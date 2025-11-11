@@ -1,0 +1,85 @@
+/* ===== Pastel UI Styling ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #fff8fb, #e8f7f0);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #5b4b8a;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: 600;
+  color: #555;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+input:focus, select:focus {
+  border-color: #b3e5d4;
+  box-shadow: 0 0 4px #b3e5d4;
+}
+
+button {
+  background: linear-gradient(90deg, #b3e5d4, #e8e8ff);
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #a5dac5, #d7d7f8);
+}
+
+#result {
+  text-align: center;
+  background: #fdf2f8;
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 25px;
+}
+
+#verdict {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-top: 30px;
+}

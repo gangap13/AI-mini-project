@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fake Profile Detection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Fake Profile Detection</h1>
+      <p>Detect whether a social media profile is genuine or fake.</p>
+    </header>
+
+    <main>
+      <form id="profileForm">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="e.g., john_doe123" required>
+
+        <label for="followers">Number of Followers</label>
+        <input type="number" id="followers" placeholder="e.g., 500" required>
+
+        <label for="posts">Number of Posts</label>
+        <input type="number" id="posts" placeholder="e.g., 50" required>
+
+        <label for="age">Account Age (days)</label>
+        <input type="number" id="age" placeholder="e.g., 365" required>
+
+        <label for="profilePic">Has Profile Picture?</label>
+        <select id="profilePic">
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+
+        <button type="button" id="detectBtn">Detect Fake Profile</button>
+      </form>
+
+      <section id="result">
+        <h2>Result</h2>
+        <p id="verdict">Enter profile details and click <b>Detect</b>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Mini Project • Fake Profile Detection © 2025</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
